@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER (HOSTED LOCALLY) -->
-<img src="assets/banner.svg?v=2" alt="Sujith .P Banner" width="100%"/>
+<img src="assets/banner.svg?v=3" alt="Sujith P Banner" width="100%"/>
 
 <!-- TYPING HEADER -->
 <a href="https://github.com/sujith553">
