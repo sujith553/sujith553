@@ -1,7 +1,4 @@
-<div align="center">
-
-
-  
+<div align="center">  
 
 <!-- HERO BANNER (HOSTED LOCALLY) -->
 <img src="assets/banner.svg" alt="Sujith P Banner" width="100%"/>
